@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import {
   Sidebar,
@@ -25,21 +26,29 @@ export function AppSidebar({ isAdmin = false }: { isAdmin?: boolean }) {
 
   return (
     <Sidebar collapsible="icon" variant="inset">
-      {/* Sticky Temple Brand Header */}
+      {/* Sticky Temple Brand Header with Official Logo */}
       <SidebarHeader className="border-b border-amber-200/60 py-3">
         <Link
           href="/"
           onClick={() => setOpenMobile(false)}
-          className="flex items-center gap-3 px-2"
+          className="flex items-center gap-2.5 px-1.5 group-data-[collapsible=icon]:justify-center group-data-[collapsible=icon]:px-0"
         >
-          <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#E06D1B] text-white font-bold">
-            ॐ
+          <div className="relative flex h-9 w-9 shrink-0 items-center justify-center">
+            <Image
+              src="/images/logo-iskcon.png"
+              alt="ISKCON Mahendranagar Logo"
+              width={36}
+              height={36}
+              className="h-9 w-9 object-contain"
+              priority
+            />
           </div>
-          <div className="flex flex-col truncate">
-            <span className="font-serif text-sm font-bold text-[#2C221E]">
+
+          <div className="flex flex-col truncate group-data-[collapsible=icon]:hidden">
+            <span className="font-serif text-sm font-bold leading-tight text-[#2C221E]">
               ISKCON Mahendranagar
             </span>
-            <span className="text-xs text-muted-foreground">
+            <span className="text-[11px] text-muted-foreground">
               Hare Krishna Movement
             </span>
           </div>
@@ -105,7 +114,7 @@ export function AppSidebar({ isAdmin = false }: { isAdmin?: boolean }) {
       </SidebarContent>
 
       {/* Sticky Bottom Footer */}
-      <SidebarFooter className="border-t border-amber-200/60 p-3 text-xs text-muted-foreground">
+      <SidebarFooter className="border-t border-amber-200/60 p-3 text-xs text-muted-foreground group-data-[collapsible=icon]:hidden">
         <p className="truncate">Bhimdatta, Kanchanpur</p>
       </SidebarFooter>
 
