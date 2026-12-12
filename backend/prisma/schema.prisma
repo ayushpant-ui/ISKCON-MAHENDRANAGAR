@@ -1,13 +1,87 @@
-// This is your Prisma schema file,
-// learn more about it in the docs: https://pris.ly/d/prisma-schema
-
-// Get a free hosted Postgres database in seconds: `npx create-db`
-
 generator client {
-  provider = "prisma-client"
-  output   = "../generated/prisma"
+  provider = "prisma-client-js"
 }
 
 datasource db {
   provider = "postgresql"
+}
+
+enum Role {
+  DEVOTEE
+  ADMIN
+}
+
+enum PaymentMethod {
+  ESEWA
+  KHALTI
+  FONEPAY_QR
+  BANK_TRANSFER
+}
+
+enum PaymentStatus {
+  PENDING
+  COMPLETED
+  FAILED
+  VERIFIED
+}
+
+model User {
+  id        String   @id @default(uuid())
+  name      String
+  email     String   @unique
+  phone     String?  @unique
+  password  String
+  role      Role     @default(DEVOTEE)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model DailyDarshan {
+  id          String   @id @default(uuid())
+  title       String
+  caption     String?
+  imageUrl    String
+  darshanDate DateTime @default(now())
+  createdAt   DateTime @default(now())
+}
+
+model TempleEvent {
+  id            String              @id @default(uuid())
+  title         String
+  description   String
+  category      String
+  eventDate     DateTime
+  location      String              @default("ISKCON Mahendranagar")
+  bannerUrl     String?
+  createdAt     DateTime            @default(now())
+  registrations EventRegistration[]
+}
+
+model EventRegistration {
+  id        String      @id @default(uuid())
+  fullName  String
+  phone     String
+  email     String?
+  roleType  String      @default("PARTICIPANT")
+  eventId   String
+  event     TempleEvent @relation(fields: [eventId], references: [id], onDelete: Cascade)
+  createdAt DateTime    @default(now())
+}
+
+model Donation {
+  id            String        @id @default(uuid())
+  receiptNo     String        @unique
+  sevaId        String
+  sevaTitle     String
+  amount        Int
+  currency      String        @default("NPR")
+  donorName     String
+  phone         String
+  email         String?
+  gotraOrNote   String?
+  paymentMethod PaymentMethod
+  paymentStatus PaymentStatus @default(PENDING)
+  transactionId String?       @unique
+  createdAt     DateTime      @default(now())
+  updatedAt     DateTime      @updatedAt
 }
