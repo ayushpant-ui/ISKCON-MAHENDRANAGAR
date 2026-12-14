@@ -8,6 +8,7 @@ import { AuthModule } from './auth/auth.module.js';
 import { DarshanController } from './darshan/darshan.controller.js';
 import { DarshanModule } from './darshan/darshan.module.js';
 import { DonationsModule } from './donations/donations.module.js';
+import { PrismaModule } from './prisma/prisma.module.js';
 
 export const { ObserveModule, ObserveInstrument } = createObserveModule();
 
@@ -21,6 +22,7 @@ export const { ObserveModule, ObserveInstrument } = createObserveModule();
     AuthModule,
     DarshanModule,
     DonationsModule,
+    PrismaModule,
   ],
   controllers: [AppController, AuthController, DarshanController],
   providers: [AppService, AuthService],

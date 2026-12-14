@@ -19,7 +19,7 @@ async function main() {
       name: "ISKCON Temple Admin",
       email: adminEmail,
       phone: "9800000000",
-      password:hashedPassword,
+      password: hashedPassword,
       role: "ADMIN",
     },
   });

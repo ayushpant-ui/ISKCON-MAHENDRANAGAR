@@ -6,7 +6,7 @@ import { AppModule } from "./app.module.js";
 async function bootstrap() {
   const app = await NestFactory.create(AppModule);
 
-  app.setGlobalPrefix("api");
+  // app.setGlobalPrefix("api");
   app.use(cookieParser());
 
   app.enableCors({
@@ -24,6 +24,6 @@ async function bootstrap() {
 
   const port = process.env.PORT || 5000;
   await app.listen(port);
-  console.log(`ISKCON Mahendranagar API running on http://localhost:${port}/api`);
+  console.log(`ISKCON Mahendranagar API running on http://localhost:${port}`);
 }
 bootstrap();
