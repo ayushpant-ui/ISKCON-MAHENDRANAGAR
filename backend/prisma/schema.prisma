@@ -41,6 +41,7 @@ model DailyDarshan {
   title       String
   caption     String?
   imageUrl    String
+  publicid    String?
   darshanDate DateTime @default(now())
   createdAt   DateTime @default(now())
 }
