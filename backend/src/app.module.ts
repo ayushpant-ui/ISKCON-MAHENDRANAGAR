@@ -26,7 +26,7 @@ export const { ObserveModule, ObserveInstrument } = createObserveModule();
     PrismaModule,
     UploadModule,
   ],
-  controllers: [AppController, AuthController, DarshanController],
-  providers: [AppService, AuthService],
+  controllers: [AppController],
+  providers: [AppService, ],
 })
 export class AppModule {}
