@@ -142,4 +142,18 @@
   html {
     @apply font-sans;
   }
+
+   /* Automatic Nepali (Devanagari) font switching when NP is selected */
+  html[lang="ne"] {
+    font-family: var(--font-nepali), var(--font-sans), sans-serif;
+  }
+  html[lang="ne"] body,
+  html[lang="ne"] .font-sans,
+  html[lang="ne"] .font-serif,
+  html[lang="ne"] h1,
+  html[lang="ne"] h2,
+  html[lang="ne"] h3,
+  html[lang="ne"] h4 {
+    font-family: var(--font-nepali), var(--font-sans), sans-serif;
+  }
 }
