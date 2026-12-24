@@ -10,6 +10,7 @@ import { DarshanModule } from './darshan/darshan.module.js';
 import { DonationsModule } from './donations/donations.module.js';
 import { PrismaModule } from './prisma/prisma.module.js';
 import { UploadModule } from './upload/upload.module.js';
+import { EventsModule } from './events/events.module.js';
 
 export const { ObserveModule, ObserveInstrument } = createObserveModule();
 
@@ -25,6 +26,7 @@ export const { ObserveModule, ObserveInstrument } = createObserveModule();
     DonationsModule,
     PrismaModule,
     UploadModule,
+    EventsModule,
   ],
   controllers: [AppController],
   providers: [AppService, ],
