@@ -25,6 +25,14 @@ enum PaymentStatus {
   VERIFIED
 }
 
+enum EventCategory {
+  FESTIVAL
+  KIRTAN
+  YOUTH
+  SATSANG
+  OTHER
+}
+
 model User {
   id        String   @id @default(uuid())
   name      String
@@ -83,6 +91,23 @@ model Donation {
   paymentMethod PaymentMethod
   paymentStatus PaymentStatus @default(PENDING)
   transactionId String?       @unique
+  createdAt     DateTime      @default(now())
+  updatedAt     DateTime      @updatedAt
+}
+
+model Event {
+  id            String        @id @default(uuid())
+  title         String
+  titleNp       String?
+  description   String
+  descriptionNp String?
+  category      EventCategory @default(FESTIVAL)
+  eventDate     DateTime
+  startTime     String?
+  venue         String
+  bannerUrl     String?
+  publicId      String?
+  isFeatured    Boolean       @default(false)
   createdAt     DateTime      @default(now())
   updatedAt     DateTime      @updatedAt
 }
