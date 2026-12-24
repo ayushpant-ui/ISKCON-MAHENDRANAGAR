@@ -1,8 +1,8 @@
 import { Injectable, NotFoundException } from "@nestjs/common";
-import { EventCategory } from "@prisma/client";
-import { PrismaService } from "../prisma/prisma.service";
-import { UploadService } from "../modules/upload/upload.service";
+import {EventCategory}  from "@prisma/client";
+import { PrismaService } from "../prisma/prisma.service.js";
 import { CreateEventDto } from "./dto/create-event.dto.js";
+import { UploadService } from "../upload/upload.service.js";
 
 @Injectable()
 export class EventsService {
