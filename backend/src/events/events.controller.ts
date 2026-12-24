@@ -8,9 +8,12 @@ import {
   Body,
   UseGuards,
   UseInterceptors,
-  UploadedFile,
+  UploadedFiles,
 } from "@nestjs/common";
-import { FileInterceptor } from "@nestjs/platform-express";
+import {
+  FileFieldsInterceptor,
+  FilesInterceptor,
+} from "@nestjs/platform-express";
 import { memoryStorage } from "multer";
 import { Role } from "@prisma/client";
 import { EventsService } from "./events.service.js";
@@ -35,21 +38,58 @@ export class EventsController {
     return this.eventsService.findOne(id);
   }
 
-  // Admin only: POST /api/events (multipart/form-data with optional "banner" file)
+  // Admin only: POST /api/events (banner + optional multiple gallery photos)
   @Post()
   @UseGuards(JwtAuthGuard, RolesGuard)
   @Roles(Role.ADMIN)
   @UseInterceptors(
-    FileInterceptor("banner", {
-      storage: memoryStorage(),
-      limits: { fileSize: 5 * 1024 * 1024 }, // 5MB
-    })
+    FileFieldsInterceptor(
+      [
+        { name: "banner", maxCount: 1 },
+        { name: "photos", maxCount: 10 },
+      ],
+      {
+        storage: memoryStorage(),
+        limits: { fileSize: 5 * 1024 * 1024 },
+      }
+    )
   )
   create(
     @Body() dto: CreateEventDto,
-    @UploadedFile() banner?: Express.Multer.File
+    @UploadedFiles()
+    files?: {
+      banner?: Express.Multer.File[];
+      photos?: Express.Multer.File[];
+    }
   ) {
-    return this.eventsService.create(dto, banner);
+    const banner = files?.banner?.[0];
+    const photos = files?.photos ?? [];
+    return this.eventsService.create(dto, banner, photos);
+  }
+
+  // Admin only: POST /api/events/:id/photos (add more photos to existing event)
+  @Post(":id/photos")
+  @UseGuards(JwtAuthGuard, RolesGuard)
+  @Roles(Role.ADMIN)
+  @UseInterceptors(
+    FilesInterceptor("photos", 10, {
+      storage: memoryStorage(),
+      limits: { fileSize: 5 * 1024 * 1024 },
+    })
+  )
+  addPhotos(
+    @Param("id") id: string,
+    @UploadedFiles() files: Express.Multer.File[]
+  ) {
+    return this.eventsService.addPhotos(id, files || []);
+  }
+
+  // Admin only: DELETE /api/events/:id/photos/:photoId
+  @Delete(":id/photos/:photoId")
+  @UseGuards(JwtAuthGuard, RolesGuard)
+  @Roles(Role.ADMIN)
+  removePhoto(@Param("id") id: string, @Param("photoId") photoId: string) {
+    return this.eventsService.removePhoto(id, photoId);
   }
 
   // Admin only: DELETE /api/events/:id
