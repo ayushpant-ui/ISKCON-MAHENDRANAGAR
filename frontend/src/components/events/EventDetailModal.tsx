@@ -1,5 +1,6 @@
 "use client";
 
+import { useState } from "react";
 import { Calendar, Clock, MapPin, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { EventItem } from "@/types/event";
@@ -12,6 +13,8 @@ interface EventDetailModalProps {
 
 export function EventDetailModal({ event, onClose }: EventDetailModalProps) {
   const { lang } = useLanguage();
+  const [previewUrl, setPreviewUrl] = useState<string | null>(null);
+
   const title = lang === "np" && event.titleNp ? event.titleNp : event.title;
   const desc =
     lang === "np" && event.descriptionNp ? event.descriptionNp : event.description;
@@ -23,12 +26,12 @@ export function EventDetailModal({ event, onClose }: EventDetailModalProps) {
     >
       <div
         onClick={(e) => e.stopPropagation()}
-        className="w-full max-w-lg overflow-hidden rounded-2xl border border-[#E2D6C3] bg-white shadow-xl"
+        className="max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-2xl border border-[#E2D6C3] bg-white shadow-xl"
       >
         {event.bannerUrl && (
           <div className="relative aspect-[16/9] w-full bg-[#F4EFE6]">
             <img
-              src={event.bannerUrl}
+              src={previewUrl || event.bannerUrl}
               alt={title}
               className="h-full w-full object-cover"
             />
@@ -83,6 +86,36 @@ export function EventDetailModal({ event, onClose }: EventDetailModalProps) {
           <p className="whitespace-pre-line text-sm leading-relaxed text-[#6E5D54]">
             {desc}
           </p>
+
+          {/* Multi-photo Gallery */}
+          {event.photos && event.photos.length > 0 && (
+            <div className="space-y-2 pt-2">
+              <h3 className="text-xs font-semibold uppercase tracking-wide text-[#2C221E]">
+                {lang === "np" ? "फोटो ग्यालेरी" : "Event Gallery"} (
+                {event.photos.length})
+              </h3>
+              <div className="grid grid-cols-3 gap-2 sm:grid-cols-4">
+                {event.photos.map((photo) => (
+                  <button
+                    key={photo.id}
+                    type="button"
+                    onClick={() => setPreviewUrl(photo.imageUrl)}
+                    className={`aspect-square overflow-hidden rounded-lg border-2 transition ${
+                      previewUrl === photo.imageUrl
+                        ? "border-[#E06D1B]"
+                        : "border-transparent hover:border-[#E2D6C3]"
+                    }`}
+                  >
+                    <img
+                      src={photo.imageUrl}
+                      alt={title}
+                      className="h-full w-full object-cover"
+                    />
+                  </button>
+                ))}
+              </div>
+            </div>
+          )}
 
           <div className="flex justify-end pt-2">
             <Button
