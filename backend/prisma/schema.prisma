@@ -95,6 +95,7 @@ model Donation {
   updatedAt     DateTime      @updatedAt
 }
 
+
 model Event {
   id            String        @id @default(uuid())
   title         String
@@ -108,6 +109,16 @@ model Event {
   bannerUrl     String?
   publicId      String?
   isFeatured    Boolean       @default(false)
+  photos        EventPhoto[]
   createdAt     DateTime      @default(now())
   updatedAt     DateTime      @updatedAt
+}
+
+model EventPhoto {
+  id        String   @id @default(uuid())
+  imageUrl  String
+  publicId  String
+  eventId   String
+  event     Event    @relation(fields: [eventId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now())
 }
