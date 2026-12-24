@@ -13,11 +13,11 @@ import {
 import { FileInterceptor } from "@nestjs/platform-express";
 import { memoryStorage } from "multer";
 import { Role } from "@prisma/client";
-import { EventsService } from "./events.service";
-import { CreateEventDto } from "./dto/create-event.dto";
-import { JwtAuthGuard } from "../auth/guards/jwt-auth.guard";
-import { RolesGuard } from "../auth/guards/roles.guard";
-import { Roles } from "../auth/decorators/roles.decorator";
+import { EventsService } from "./events.service.js";
+import { CreateEventDto } from "./dto/create-event.dto.js";
+import { JwtAuthGuard } from "../common/guards/jwt-auth.guard.js";
+import { RolesGuard } from "../common/guards/roles.guard.js";
+import { Roles } from "../common/decorators/roles.decorator.js";
 
 @Controller("events")
 export class EventsController {
