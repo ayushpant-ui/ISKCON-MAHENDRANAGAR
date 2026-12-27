@@ -9,6 +9,6 @@ import { PrismaModule } from "../prisma/prisma.module.js";
 @Module({
   imports: [PrismaModule],
   controllers: [DonationsController],
-  providers: [DonationsService, EsewaService, ],
+  providers: [DonationsService, EsewaService,]
 })
 export class DonationsModule {}
