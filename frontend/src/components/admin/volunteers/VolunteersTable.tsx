@@ -28,7 +28,7 @@ export function VolunteersTable({
   if (isLoading) {
     return (
       <div className="flex items-center justify-center rounded-2xl border border-[#E2D6C3] bg-white p-12">
-        <Loader2 className="h-6 w-6 animate-spin text-[#E06D1B]" />
+        <Loader2 className="h-6 w-6 animate-spin text-primary" />
       </div>
     );
   }
@@ -36,7 +36,7 @@ export function VolunteersTable({
   if (items.length === 0) {
     return (
       <div className="flex flex-col items-center justify-center rounded-2xl border border-[#E2D6C3] bg-white p-12 text-center">
-        <Users className="mb-2 h-8 w-8 text-[#E06D1B]" />
+        <Users className="mb-2 h-8 w-8 text-primary" />
         <p className="text-sm font-semibold text-[#2C221E]">
           No volunteer registrations found
         </p>

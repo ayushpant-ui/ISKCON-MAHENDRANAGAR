@@ -103,7 +103,7 @@ export function VolunteerForm() {
         <Button
           type="button"
           onClick={() => setSubmitted(false)}
-          className="bg-[#E06D1B] text-white hover:bg-[#c95e14]"
+          className="bg-primary text-white hover:bg-primary/90"
         >
           {lang === "np" ? "अर्को दर्ता गर्नुहोस्" : "Register Another Volunteer"}
         </Button>
@@ -125,7 +125,7 @@ export function VolunteerForm() {
             type="text"
             {...register("fullName")}
             placeholder="e.g. Hari Bahadur Thapa"
-            className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2 text-sm text-[#2C221E] focus:border-[#E06D1B] focus:outline-none"
+            className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2 text-sm text-[#2C221E] focus:border-primary focus:outline-none"
           />
           {errors.fullName && (
             <p className="mt-1 text-xs text-destructive">{errors.fullName.message}</p>
@@ -140,7 +140,7 @@ export function VolunteerForm() {
             type="tel"
             {...register("phone")}
             placeholder="98XXXXXXXX"
-            className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2 text-sm text-[#2C221E] focus:border-[#E06D1B] focus:outline-none"
+            className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2 text-sm text-[#2C221E] focus:border-primary focus:outline-none"
           />
           {errors.phone && (
             <p className="mt-1 text-xs text-destructive">{errors.phone.message}</p>
@@ -155,7 +155,7 @@ export function VolunteerForm() {
             type="email"
             {...register("email")}
             placeholder="you@example.com"
-            className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2 text-sm text-[#2C221E] focus:border-[#E06D1B] focus:outline-none"
+            className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2 text-sm text-[#2C221E] focus:border-primary focus:outline-none"
           />
           {errors.email && (
             <p className="mt-1 text-xs text-destructive">{errors.email.message}</p>
@@ -170,7 +170,7 @@ export function VolunteerForm() {
             type="number"
             {...register("age")}
             placeholder="e.g. 22"
-            className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2 text-sm text-[#2C221E] focus:border-[#E06D1B] focus:outline-none"
+            className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2 text-sm text-[#2C221E] focus:border-primary focus:outline-none"
           />
           {errors.age && (
             <p className="mt-1 text-xs text-destructive">{errors.age.message}</p>
@@ -185,7 +185,7 @@ export function VolunteerForm() {
           </label>
           <select
             {...register("sevaArea")}
-            className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2 text-sm text-[#2C221E] focus:border-[#E06D1B] focus:outline-none"
+            className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2 text-sm text-[#2C221E] focus:border-primary focus:outline-none"
           >
             {SEVA_AREAS.map((area) => (
               <option key={area.value} value={area.value}>
@@ -203,7 +203,7 @@ export function VolunteerForm() {
             type="text"
             {...register("availability")}
             placeholder="Sundays, Evenings, Festivals..."
-            className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2 text-sm text-[#2C221E] focus:border-[#E06D1B] focus:outline-none"
+            className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2 text-sm text-[#2C221E] focus:border-primary focus:outline-none"
           />
           {errors.availability && (
             <p className="mt-1 text-xs text-destructive">
@@ -221,7 +221,7 @@ export function VolunteerForm() {
           type="text"
           {...register("address")}
           placeholder="Mahendranagar, Kanchanpur"
-          className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2 text-sm text-[#2C221E] focus:border-[#E06D1B] focus:outline-none"
+          className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2 text-sm text-[#2C221E] focus:border-primary focus:outline-none"
         />
       </div>
 
@@ -235,7 +235,7 @@ export function VolunteerForm() {
           rows={3}
           {...register("experience")}
           placeholder="Cooking, photography, mridanga, crowd management..."
-          className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2 text-sm text-[#2C221E] focus:border-[#E06D1B] focus:outline-none"
+          className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2 text-sm text-[#2C221E] focus:border-primary focus:outline-none"
         />
       </div>
 
@@ -249,7 +249,7 @@ export function VolunteerForm() {
       <Button
         type="submit"
         disabled={isSubmitting}
-        className="h-11 w-full bg-[#E06D1B] text-sm font-semibold text-white hover:bg-[#c95e14]"
+        className="h-11 w-full bg-primary text-sm font-semibold text-white hover:bg-primary/90"
       >
         {isSubmitting ? (
           <>
