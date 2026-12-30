@@ -33,7 +33,7 @@ export function AboutMissionSection() {
       <div className="grid gap-6 lg:grid-cols-12">
         {/* Left: Narrative Story */}
         <div className="space-y-4 rounded-2xl border border-[#E2D6C3] bg-white p-6 shadow-xs lg:col-span-7">
-          <span className="text-xs font-semibold uppercase tracking-wider text-[#E06D1B]">
+          <span className="text-xs font-semibold uppercase tracking-wider text-primary">
             Our Spiritual Heritage
           </span>
           <h2 className="font-serif text-2xl font-bold text-[#2C221E]">
@@ -57,7 +57,7 @@ export function AboutMissionSection() {
         {/* Right: Srila Prabhupada Quote Card */}
         <div className="flex flex-col justify-between rounded-2xl border border-[#E2D6C3] bg-[#F4EFE6] p-6 lg:col-span-5">
           <div className="space-y-3">
-            <div className="flex h-10 w-10 items-center justify-center rounded-full bg-[#E06D1B]/15 font-serif text-xl font-bold text-[#E06D1B]">
+            <div className="flex h-10 w-10 items-center justify-center rounded-full bg-primary/15 font-serif text-xl font-bold text-primary">
               ॐ
             </div>
             <blockquote className="font-serif text-base italic leading-relaxed text-[#2C221E]">
@@ -82,7 +82,7 @@ export function AboutMissionSection() {
             key={pillar.title}
             className="rounded-xl border border-[#E2D6C3] bg-white p-5 space-y-2.5"
           >
-            <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#F4EFE6] text-[#E06D1B]">
+            <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#F4EFE6] text-primary">
               <pillar.icon className="h-4 w-4" />
             </div>
             <h3 className="font-serif text-base font-bold text-[#2C221E]">{pillar.title}</h3>

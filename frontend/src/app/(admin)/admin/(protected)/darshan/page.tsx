@@ -88,11 +88,11 @@ export default function AdminDarshanPage() {
 
           {isLoading ? (
             <div className="flex items-center justify-center rounded-2xl border border-[#E2D6C3] bg-white p-12">
-              <Loader2 className="h-6 w-6 animate-spin text-[#E06D1B]" />
+              <Loader2 className="h-6 w-6 animate-spin text-primary" />
             </div>
           ) : items.length === 0 ? (
             <div className="flex flex-col items-center justify-center rounded-2xl border border-[#E2D6C3] bg-white p-10 text-center">
-              <Sparkles className="mb-2 h-7 w-7 text-[#E06D1B]" />
+              <Sparkles className="mb-2 h-7 w-7 text-primary" />
               <p className="text-sm font-semibold text-[#2C221E]">No Darshan uploaded yet</p>
               <p className="mt-1 text-xs text-muted-foreground">
                 Use the form on the left to publish today&apos;s altar photo.
@@ -115,7 +115,7 @@ export default function AdminDarshanPage() {
 
                   <div className="space-y-2 p-3.5">
                     <div>
-                      <p className="flex items-center gap-1 text-[11px] font-medium text-[#E06D1B]">
+                      <p className="flex items-center gap-1 text-[11px] font-medium text-primary">
                         <Calendar className="h-3 w-3" />
                         {new Date(item.darshanDate || item.createdAt).toLocaleDateString(
                           "en-US",

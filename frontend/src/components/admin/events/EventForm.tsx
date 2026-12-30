@@ -171,8 +171,8 @@ export function EventForm({ onCreated }: EventFormProps) {
             </button>
           </div>
         ) : (
-          <label className="flex cursor-pointer flex-col items-center justify-center rounded-xl border-2 border-dashed border-[#E2D6C3] bg-[#FAF7F2] p-4 text-center transition hover:border-[#E06D1B]">
-            <UploadCloud className="mb-1 h-6 w-6 text-[#E06D1B]" />
+          <label className="flex cursor-pointer flex-col items-center justify-center rounded-xl border-2 border-dashed border-[#E2D6C3] bg-[#FAF7F2] p-4 text-center transition hover:border-primary">
+            <UploadCloud className="mb-1 h-6 w-6 text-primary" />
             <span className="text-xs font-semibold text-[#2C221E]">
               Upload poster banner
             </span>
@@ -194,8 +194,8 @@ export function EventForm({ onCreated }: EventFormProps) {
         <label className="mb-1 block text-xs font-medium text-[#2C221E]">
           Event Gallery Photos ({galleryFiles.length}/10)
         </label>
-        <label className="flex cursor-pointer items-center justify-center gap-2 rounded-xl border border-dashed border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2.5 text-xs font-medium text-[#2C221E] transition hover:border-[#E06D1B]">
-          <Images className="h-4 w-4 text-[#E06D1B]" />
+        <label className="flex cursor-pointer items-center justify-center gap-2 rounded-xl border border-dashed border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2.5 text-xs font-medium text-[#2C221E] transition hover:border-primary">
+          <Images className="h-4 w-4 text-primary" />
           <span>Add multiple photos</span>
           <input
             type="file"
@@ -241,7 +241,7 @@ export function EventForm({ onCreated }: EventFormProps) {
             type="text"
             {...register("title")}
             placeholder="e.g. Sri Krishna Janmashtami 2026"
-            className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2 text-sm text-[#2C221E] focus:border-[#E06D1B] focus:outline-none"
+            className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2 text-sm text-[#2C221E] focus:border-primary focus:outline-none"
           />
           {errors.title && (
             <p className="mt-1 text-xs text-destructive">{errors.title.message}</p>
@@ -256,7 +256,7 @@ export function EventForm({ onCreated }: EventFormProps) {
             type="text"
             {...register("titleNp")}
             placeholder="e.g. श्रीकृष्ण जन्माष्टमी उत्सव"
-            className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2 text-sm text-[#2C221E] focus:border-[#E06D1B] focus:outline-none"
+            className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2 text-sm text-[#2C221E] focus:border-primary focus:outline-none"
           />
         </div>
       </div>
@@ -269,7 +269,7 @@ export function EventForm({ onCreated }: EventFormProps) {
           </label>
           <select
             {...register("category")}
-            className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2 text-sm text-[#2C221E] focus:border-[#E06D1B] focus:outline-none"
+            className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2 text-sm text-[#2C221E] focus:border-primary focus:outline-none"
           >
             <option value="FESTIVAL">Festival</option>
             <option value="KIRTAN">Kirtan</option>
@@ -286,7 +286,7 @@ export function EventForm({ onCreated }: EventFormProps) {
           <input
             type="date"
             {...register("eventDate")}
-            className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2 text-sm text-[#2C221E] focus:border-[#E06D1B] focus:outline-none"
+            className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2 text-sm text-[#2C221E] focus:border-primary focus:outline-none"
           />
           {errors.eventDate && (
             <p className="mt-1 text-xs text-destructive">
@@ -306,7 +306,7 @@ export function EventForm({ onCreated }: EventFormProps) {
             type="text"
             {...register("startTime")}
             placeholder="e.g. 04:30 PM"
-            className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2 text-sm text-[#2C221E] focus:border-[#E06D1B] focus:outline-none"
+            className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2 text-sm text-[#2C221E] focus:border-primary focus:outline-none"
           />
         </div>
 
@@ -317,7 +317,7 @@ export function EventForm({ onCreated }: EventFormProps) {
           <input
             type="text"
             {...register("venue")}
-            className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2 text-sm text-[#2C221E] focus:border-[#E06D1B] focus:outline-none"
+            className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2 text-sm text-[#2C221E] focus:border-primary focus:outline-none"
           />
           {errors.venue && (
             <p className="mt-1 text-xs text-destructive">{errors.venue.message}</p>
@@ -334,7 +334,7 @@ export function EventForm({ onCreated }: EventFormProps) {
           rows={3}
           {...register("description")}
           placeholder="Program schedule, kirtan details, and prasadam info..."
-          className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2 text-sm text-[#2C221E] focus:border-[#E06D1B] focus:outline-none"
+          className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2 text-sm text-[#2C221E] focus:border-primary focus:outline-none"
         />
         {errors.description && (
           <p className="mt-1 text-xs text-destructive">
@@ -351,7 +351,7 @@ export function EventForm({ onCreated }: EventFormProps) {
           rows={2}
           {...register("descriptionNp")}
           placeholder="कार्यक्रमको विवरण र प्रसाद जानकारी..."
-          className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2 text-sm text-[#2C221E] focus:border-[#E06D1B] focus:outline-none"
+          className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2 text-sm text-[#2C221E] focus:border-primary focus:outline-none"
         />
       </div>
 
@@ -381,7 +381,7 @@ export function EventForm({ onCreated }: EventFormProps) {
       <Button
         type="submit"
         disabled={isSubmitting}
-        className="w-full bg-[#E06D1B] text-white hover:bg-[#c95e14]"
+        className="w-full bg-primary text-white hover:bg-primary/90"
       >
         {isSubmitting ? (
           <>

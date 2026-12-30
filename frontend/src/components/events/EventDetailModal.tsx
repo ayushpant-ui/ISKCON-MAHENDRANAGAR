@@ -63,7 +63,7 @@ export function EventDetailModal({ event, onClose }: EventDetailModalProps) {
 
           <div className="flex flex-wrap gap-3 rounded-xl bg-[#FAF7F2] p-3 text-xs text-[#2C221E]">
             <span className="flex items-center gap-1.5">
-              <Calendar className="h-3.5 w-3.5 text-[#E06D1B]" />
+              <Calendar className="h-3.5 w-3.5 text-primary" />
               {new Date(event.eventDate).toLocaleDateString("en-US", {
                 weekday: "long",
                 month: "long",
@@ -73,12 +73,12 @@ export function EventDetailModal({ event, onClose }: EventDetailModalProps) {
             </span>
             {event.startTime && (
               <span className="flex items-center gap-1.5">
-                <Clock className="h-3.5 w-3.5 text-[#E06D1B]" />
+                <Clock className="h-3.5 w-3.5 text-primary" />
                 {event.startTime}
               </span>
             )}
             <span className="flex items-center gap-1.5">
-              <MapPin className="h-3.5 w-3.5 text-[#E06D1B]" />
+              <MapPin className="h-3.5 w-3.5 text-primary" />
               {event.venue}
             </span>
           </div>
@@ -102,7 +102,7 @@ export function EventDetailModal({ event, onClose }: EventDetailModalProps) {
                     onClick={() => setPreviewUrl(photo.imageUrl)}
                     className={`aspect-square overflow-hidden rounded-lg border-2 transition ${
                       previewUrl === photo.imageUrl
-                        ? "border-[#E06D1B]"
+                        ? "border-primary"
                         : "border-transparent hover:border-[#E2D6C3]"
                     }`}
                   >

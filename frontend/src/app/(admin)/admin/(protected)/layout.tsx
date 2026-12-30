@@ -43,7 +43,7 @@ export default function ProtectedAdminLayout({
   if (!admin) {
     return (
       <div className="flex min-h-screen items-center justify-center bg-[#FAF7F2]">
-        <Loader2 className="h-6 w-6 animate-spin text-[#E06D1B]" />
+        <Loader2 className="h-6 w-6 animate-spin text-primary" />
       </div>
     );
   }

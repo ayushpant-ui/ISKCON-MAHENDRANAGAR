@@ -13,7 +13,7 @@ export function AartiScheduleCard() {
     <div className="flex flex-col justify-between rounded-2xl border border-[#E2D6C3] bg-white p-5 shadow-xs lg:col-span-5">
       <div className="space-y-4">
         <div className="flex items-center gap-2 border-b border-[#E2D6C3] pb-3">
-          <Clock className="h-5 w-5 text-[#E06D1B]" />
+          <Clock className="h-5 w-5 text-primary" />
           <div>
             <h2 className="font-serif text-lg font-bold text-[#2C221E]">
               Daily Temple Schedule
@@ -38,7 +38,7 @@ export function AartiScheduleCard() {
       </div>
 
       <div className="mt-4 rounded-xl bg-[#F4EFE6] p-3 text-xs text-[#2C221E]">
-        <span className="font-semibold text-[#E06D1B]">Sunday Love Feast:</span> Every Sunday
+        <span className="font-semibold text-primary">Sunday Love Feast:</span> Every Sunday
         from 11:00 AM – 2:00 PM (Kirtan, Gita Class &amp; Free Maha-Prasadam).
       </div>
     </div>

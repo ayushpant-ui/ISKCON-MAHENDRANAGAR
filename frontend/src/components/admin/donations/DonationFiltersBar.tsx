@@ -33,7 +33,7 @@ export function DonationFiltersBar({
           value={searchQuery}
           onChange={(e) => onSearchChange(e.target.value)}
           placeholder="Search receipt, donor, phone, txn ID..."
-          className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] py-2 pl-9 pr-3 text-sm text-[#2C221E] focus:border-[#E06D1B] focus:outline-none"
+          className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] py-2 pl-9 pr-3 text-sm text-[#2C221E] focus:border-primary focus:outline-none"
         />
       </div>
 
@@ -45,8 +45,8 @@ export function DonationFiltersBar({
             onClick={() => onStatusChange(status)}
             className={`rounded-lg px-3 py-1.5 text-xs font-medium transition ${
               statusFilter === status
-                ? "bg-[#E06D1B] text-white"
-                : "border border-[#E2D6C3] bg-[#FAF7F2] text-[#2C221E] hover:border-[#E06D1B]"
+                ? "bg-primary text-white"
+                : "border border-[#E2D6C3] bg-[#FAF7F2] text-[#2C221E] hover:border-primary"
             }`}
           >
             {status}

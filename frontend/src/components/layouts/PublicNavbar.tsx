@@ -44,7 +44,7 @@ export function PublicNavbar() {
           render={<Link href="/donate" />}
           nativeButton={false}
           size="sm"
-          className="bg-[#E06D1B] text-white hover:bg-[#c95e14]"
+          className="bg-primary text-white hover:bg-primary/90"
         >
           {lang === "np" ? "सेवा दान" : "Donate Seva"}
         </Button>

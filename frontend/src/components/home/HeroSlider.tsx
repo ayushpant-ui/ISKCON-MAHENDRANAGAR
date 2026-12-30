@@ -193,7 +193,7 @@ export function HeroSlider() {
               className="font-sans text-3xl font-extrabold leading-[1.12] tracking-tight text-white sm:text-5xl lg:text-[54px]"
             >
               <span className="block">{activeSlide.titlePrefix}</span>
-              <span className="block text-[#F28500]">{activeSlide.titleHighlight}</span>
+              <span className="block text-primary-light">{activeSlide.titleHighlight}</span>
             </motion.h1>
 
             {/* Subtitle */}
@@ -213,7 +213,7 @@ export function HeroSlider() {
                 <Button
                   render={<Link href={activeSlide.primaryCta.href} />}
                   nativeButton={false}
-                  className="h-10 rounded-lg bg-[#E06D1B] px-5 text-xs font-semibold text-white shadow-md hover:bg-[#c95e14] sm:h-11 sm:text-sm"
+                  className="h-10 rounded-lg bg-primary px-5 text-xs font-semibold text-white shadow-md hover:bg-primary/90 sm:h-11 sm:text-sm"
                 >
                   {activeSlide.primaryCta.label}
                   <ArrowRight className="ml-2 h-4 w-4" />
@@ -277,7 +277,7 @@ export function HeroSlider() {
                 className={cn(
                   "block h-2 rounded-full",
                   isActive
-                    ? "w-7 bg-[#F28500]"
+                    ? "w-7 bg-primary-light"
                     : "w-2 bg-white/50 hover:bg-white/80"
                 )}
               />

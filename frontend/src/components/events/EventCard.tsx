@@ -30,7 +30,7 @@ export function EventCard({ event, onSelect }: EventCardProps) {
   return (
     <article
       onClick={() => onSelect(event)}
-      className="group flex cursor-pointer flex-col overflow-hidden rounded-2xl border border-[#E2D6C3] bg-white shadow-xs transition hover:-translate-y-0.5 hover:border-[#E06D1B]/60 hover:shadow-md"
+      className="group flex cursor-pointer flex-col overflow-hidden rounded-2xl border border-[#E2D6C3] bg-white shadow-xs transition hover:-translate-y-0.5 hover:border-primary/60 hover:shadow-md"
     >
       {/* Banner Image */}
       <div className="relative aspect-[16/9] w-full overflow-hidden bg-[#F4EFE6]">
@@ -42,7 +42,7 @@ export function EventCard({ event, onSelect }: EventCardProps) {
           />
         ) : (
           <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-[#F4EFE6] to-[#EAE0D0]">
-            <Sparkles className="h-8 w-8 text-[#E06D1B]/70" />
+            <Sparkles className="h-8 w-8 text-primary/70" />
           </div>
         )}
 
@@ -51,27 +51,27 @@ export function EventCard({ event, onSelect }: EventCardProps) {
           <p className="font-serif text-base font-bold leading-none text-[#2C221E]">
             {day}
           </p>
-          <p className="mt-0.5 text-[10px] font-semibold uppercase tracking-wide text-[#E06D1B]">
+          <p className="mt-0.5 text-[10px] font-semibold uppercase tracking-wide text-primary">
             {month}
           </p>
         </div>
 
         {/* Category Pill */}
-        <span className="absolute right-3 top-3 rounded-full bg-[#E06D1B] px-2.5 py-0.5 text-[10px] font-semibold text-white shadow-xs">
+        <span className="absolute right-3 top-3 rounded-full bg-primary px-2.5 py-0.5 text-[10px] font-semibold text-white shadow-xs">
           {CATEGORY_LABELS[event.category]?.[lang] ?? event.category}
         </span>
       </div>
 
       {/* Content */}
       <div className="flex flex-1 flex-col p-4">
-        <h3 className="line-clamp-2 font-serif text-base font-bold text-[#2C221E] group-hover:text-[#E06D1B]">
+        <h3 className="line-clamp-2 font-serif text-base font-bold text-[#2C221E] group-hover:text-primary">
           {title}
         </h3>
         <p className="mt-1.5 line-clamp-2 text-xs text-[#6E5D54]">{desc}</p>
 
         <div className="mt-auto space-y-1.5 pt-4 text-[11px] text-[#6E5D54]">
           <div className="flex items-center gap-1.5">
-            <Calendar className="h-3.5 w-3.5 text-[#E06D1B]" />
+            <Calendar className="h-3.5 w-3.5 text-primary" />
             <span>
               {dateObj.toLocaleDateString("en-US", {
                 weekday: "short",
@@ -83,12 +83,12 @@ export function EventCard({ event, onSelect }: EventCardProps) {
           </div>
           {event.startTime && (
             <div className="flex items-center gap-1.5">
-              <Clock className="h-3.5 w-3.5 text-[#E06D1B]" />
+              <Clock className="h-3.5 w-3.5 text-primary" />
               <span>{event.startTime}</span>
             </div>
           )}
           <div className="flex items-center gap-1.5">
-            <MapPin className="h-3.5 w-3.5 text-[#E06D1B]" />
+            <MapPin className="h-3.5 w-3.5 text-primary" />
             <span className="truncate">{event.venue}</span>
           </div>
         </div>

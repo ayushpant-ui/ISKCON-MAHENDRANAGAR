@@ -77,8 +77,8 @@ export function SevaCategories({ selectedSevaId, onSelectSeva }: SevaCategoriesP
               className={cn(
                 "relative flex flex-col justify-between rounded-xl border p-4 text-left transition-all",
                 isSelected
-                  ? "border-[#E06D1B] bg-[#F4EFE6] ring-2 ring-[#E06D1B]/20"
-                  : "border-[#E2D6C3] bg-white hover:border-[#E06D1B]/50"
+                  ? "border-primary bg-[#F4EFE6] ring-2 ring-[#E06D1B]/20"
+                  : "border-[#E2D6C3] bg-white hover:border-primary/50"
               )}
             >
               <div className="space-y-2">
@@ -87,15 +87,15 @@ export function SevaCategories({ selectedSevaId, onSelectSeva }: SevaCategoriesP
                     className={cn(
                       "flex h-9 w-9 items-center justify-center rounded-lg",
                       isSelected
-                        ? "bg-[#E06D1B] text-white"
-                        : "bg-[#F4EFE6] text-[#E06D1B]"
+                        ? "bg-primary text-white"
+                        : "bg-[#F4EFE6] text-primary"
                     )}
                   >
                     <Icon className="h-4 w-4" />
                   </div>
 
                   {isSelected && (
-                    <CheckCircle2 className="h-5 w-5 text-[#E06D1B]" />
+                    <CheckCircle2 className="h-5 w-5 text-primary" />
                   )}
                 </div>
 
@@ -103,7 +103,7 @@ export function SevaCategories({ selectedSevaId, onSelectSeva }: SevaCategoriesP
                   <h3 className="font-serif text-sm font-bold text-[#2C221E]">
                     {seva.title}
                   </h3>
-                  <p className="text-[11px] font-medium text-[#E06D1B]">
+                  <p className="text-[11px] font-medium text-primary">
                     {seva.nepaliTitle}
                   </p>
                 </div>

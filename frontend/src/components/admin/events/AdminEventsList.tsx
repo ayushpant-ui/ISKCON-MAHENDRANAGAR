@@ -28,7 +28,7 @@ export function AdminEventsList({
   if (isLoading) {
     return (
       <div className="flex items-center justify-center rounded-2xl border border-[#E2D6C3] bg-white p-12">
-        <Loader2 className="h-6 w-6 animate-spin text-[#E06D1B]" />
+        <Loader2 className="h-6 w-6 animate-spin text-primary" />
       </div>
     );
   }
@@ -36,7 +36,7 @@ export function AdminEventsList({
   if (items.length === 0) {
     return (
       <div className="flex flex-col items-center justify-center rounded-2xl border border-[#E2D6C3] bg-white p-10 text-center">
-        <CalendarDays className="mb-2 h-7 w-7 text-[#E06D1B]" />
+        <CalendarDays className="mb-2 h-7 w-7 text-primary" />
         <p className="text-sm font-semibold text-[#2C221E]">
           No events published yet
         </p>
@@ -63,11 +63,11 @@ export function AdminEventsList({
               />
             ) : (
               <div className="flex h-full w-full items-center justify-center">
-                <Sparkles className="h-7 w-7 text-[#E06D1B]/60" />
+                <Sparkles className="h-7 w-7 text-primary/60" />
               </div>
             )}
 
-            <span className="absolute right-2.5 top-2.5 rounded-full bg-[#E06D1B] px-2.5 py-0.5 text-[10px] font-semibold text-white">
+            <span className="absolute right-2.5 top-2.5 rounded-full bg-primary px-2.5 py-0.5 text-[10px] font-semibold text-white">
               {ev.category}
             </span>
           </div>
@@ -86,7 +86,7 @@ export function AdminEventsList({
 
             <div className="space-y-1 text-[11px] text-[#6E5D54]">
               <p className="flex items-center gap-1.5">
-                <Calendar className="h-3 w-3 text-[#E06D1B]" />
+                <Calendar className="h-3 w-3 text-primary" />
                 {new Date(ev.eventDate).toLocaleDateString("en-US", {
                   month: "short",
                   day: "numeric",
@@ -95,12 +95,12 @@ export function AdminEventsList({
               </p>
               {ev.startTime && (
                 <p className="flex items-center gap-1.5">
-                  <Clock className="h-3 w-3 text-[#E06D1B]" />
+                  <Clock className="h-3 w-3 text-primary" />
                   {ev.startTime}
                 </p>
               )}
               <p className="flex items-center gap-1.5">
-                <MapPin className="h-3 w-3 text-[#E06D1B]" />
+                <MapPin className="h-3 w-3 text-primary" />
                 <span className="truncate">{ev.venue}</span>
               </p>
             </div>

@@ -76,7 +76,7 @@ export function DailyDarshanCard() {
         {/* Card Header */}
         <div className="mb-4 flex items-start justify-between gap-3">
           <div>
-            <span className="text-[11px] font-semibold uppercase tracking-wider text-[#E06D1B]">
+            <span className="text-[11px] font-semibold uppercase tracking-wider text-primary">
               Mangala &amp; Shringar
             </span>
             <h2 className="font-serif text-xl font-bold text-[#2C221E]">
@@ -87,7 +87,7 @@ export function DailyDarshanCard() {
           <div className="flex items-center gap-2">
             {formattedDate && (
               <span className="inline-flex items-center gap-1 rounded-full bg-[#F4EFE6] px-3 py-1 text-[11px] font-medium text-[#2C221E]">
-                <Calendar className="h-3 w-3 text-[#E06D1B]" />
+                <Calendar className="h-3 w-3 text-primary" />
                 {formattedDate}
               </span>
             )}
@@ -95,7 +95,7 @@ export function DailyDarshanCard() {
               type="button"
               onClick={fetchLatestDarshan}
               title="Refresh Darshan"
-              className="flex h-7 w-7 items-center justify-center rounded-full border border-[#E2D6C3] bg-[#FAF7F2] text-[#2C221E] transition hover:border-[#E06D1B] hover:text-[#E06D1B]"
+              className="flex h-7 w-7 items-center justify-center rounded-full border border-[#E2D6C3] bg-[#FAF7F2] text-[#2C221E] transition hover:border-primary hover:text-primary"
             >
               <RefreshCw
                 className={`h-3.5 w-3.5 ${isLoading ? "animate-spin" : ""}`}
@@ -108,7 +108,7 @@ export function DailyDarshanCard() {
         <div className="group relative aspect-[16/10] w-full overflow-hidden rounded-xl border border-[#E2D6C3] bg-gradient-to-br from-[#FBF3D5] via-[#F6E6B4] to-[#EED595]">
           {isLoading && !darshan ? (
             <div className="flex h-full w-full animate-pulse flex-col items-center justify-center gap-2 text-amber-800/70">
-              <Sparkles className="h-7 w-7 animate-bounce text-[#E06D1B]" />
+              <Sparkles className="h-7 w-7 animate-bounce text-primary" />
               <span className="text-xs font-medium">
                 Loading Sri Sri Radha Krishna Darshan...
               </span>
@@ -146,7 +146,7 @@ export function DailyDarshanCard() {
           ) : (
             /* Devotional Placeholder before first admin upload */
             <div className="flex h-full w-full flex-col items-center justify-center p-6 text-center">
-              <span className="font-serif text-4xl font-bold text-[#E06D1B]">
+              <span className="font-serif text-4xl font-bold text-primary">
                 ॐ
               </span>
               <p className="mt-2 font-serif text-base font-bold text-[#2C221E]">
@@ -171,10 +171,10 @@ export function DailyDarshanCard() {
             nativeButton={false}
             variant="outline"
             size="sm"
-            className="border-[#E2D6C3] bg-[#FAF7F2] text-xs font-semibold text-[#2C221E] hover:border-[#E06D1B] hover:bg-[#F4EFE6]"
+            className="border-[#E2D6C3] bg-[#FAF7F2] text-xs font-semibold text-[#2C221E] hover:border-primary hover:bg-[#F4EFE6]"
           >
             View Darshan Archive
-            <ArrowRight className="ml-1.5 h-3.5 w-3.5 text-[#E06D1B]" />
+            <ArrowRight className="ml-1.5 h-3.5 w-3.5 text-primary" />
           </Button>
         </div>
       </div>

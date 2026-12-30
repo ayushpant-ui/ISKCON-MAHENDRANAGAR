@@ -4,7 +4,7 @@ export function BankDetailsCard() {
   return (
     <div className="space-y-4 rounded-2xl border border-[#E2D6C3] bg-[#F4EFE6] p-5">
       <div className="flex items-center gap-2 border-b border-[#E2D6C3] pb-3">
-        <Landmark className="h-5 w-5 text-[#E06D1B]" />
+        <Landmark className="h-5 w-5 text-primary" />
         <div>
           <h3 className="font-serif text-base font-bold text-[#2C221E]">
             Direct Bank &amp; QR Transfer
@@ -46,7 +46,7 @@ export function BankDetailsCard() {
       </div>
 
       <div className="flex items-start gap-2 text-[11px] text-muted-foreground">
-        <PhoneCall className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#E06D1B]" />
+        <PhoneCall className="mt-0.5 h-3.5 w-3.5 shrink-0 text-primary" />
         <span>
           After direct bank transfer, send your transaction screenshot on WhatsApp/Viber to the
           temple office for an official receipt.

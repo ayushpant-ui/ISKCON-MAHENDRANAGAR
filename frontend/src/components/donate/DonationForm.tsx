@@ -141,7 +141,7 @@ export function DonationForm({ selectedSeva }: DonationFormProps) {
             </h2>
             <p className="text-xs text-muted-foreground">
               Selected Seva:{" "}
-              <span className="font-semibold text-[#E06D1B]">
+              <span className="font-semibold text-primary">
                 {selectedSeva.title}
               </span>
             </p>
@@ -158,8 +158,8 @@ export function DonationForm({ selectedSeva }: DonationFormProps) {
                 className={cn(
                   "rounded-lg border px-3.5 py-2 text-xs font-semibold transition-colors",
                   currentAmount === preset
-                    ? "border-[#E06D1B] bg-[#E06D1B] text-white"
-                    : "border-[#E2D6C3] bg-[#FAF7F2] text-[#2C221E] hover:border-[#E06D1B]"
+                    ? "border-primary bg-primary text-white"
+                    : "border-[#E2D6C3] bg-[#FAF7F2] text-[#2C221E] hover:border-primary"
                 )}
               >
                 Rs. {preset.toLocaleString()}
@@ -176,7 +176,7 @@ export function DonationForm({ selectedSeva }: DonationFormProps) {
                 type="number"
                 {...register("amount", { valueAsNumber: true })}
                 placeholder="Enter custom amount"
-                className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] py-2.5 pl-12 pr-4 text-sm font-semibold text-[#2C221E] focus:border-[#E06D1B] focus:outline-none focus:ring-2 focus:ring-[#E06D1B]/20"
+                className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] py-2.5 pl-12 pr-4 text-sm font-semibold text-[#2C221E] focus:border-primary focus:outline-none focus:ring-2 focus:ring-[#E06D1B]/20"
               />
             </div>
             {errors.amount && (
@@ -202,7 +202,7 @@ export function DonationForm({ selectedSeva }: DonationFormProps) {
                 type="text"
                 {...register("donorName")}
                 placeholder="e.g. Hari Bahadur Thapa"
-                className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2 text-sm text-[#2C221E] focus:border-[#E06D1B] focus:outline-none"
+                className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2 text-sm text-[#2C221E] focus:border-primary focus:outline-none"
               />
               {errors.donorName && (
                 <p className="mt-1 text-xs text-destructive">
@@ -220,7 +220,7 @@ export function DonationForm({ selectedSeva }: DonationFormProps) {
                 type="tel"
                 {...register("phone")}
                 placeholder="98XXXXXXXX"
-                className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2 text-sm text-[#2C221E] focus:border-[#E06D1B] focus:outline-none"
+                className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2 text-sm text-[#2C221E] focus:border-primary focus:outline-none"
               />
               {errors.phone && (
                 <p className="mt-1 text-xs text-destructive">
@@ -237,7 +237,7 @@ export function DonationForm({ selectedSeva }: DonationFormProps) {
                 type="email"
                 {...register("email")}
                 placeholder="you@example.com"
-                className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2 text-sm text-[#2C221E] focus:border-[#E06D1B] focus:outline-none"
+                className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2 text-sm text-[#2C221E] focus:border-primary focus:outline-none"
               />
               {errors.email && (
                 <p className="mt-1 text-xs text-destructive">
@@ -254,7 +254,7 @@ export function DonationForm({ selectedSeva }: DonationFormProps) {
                 type="text"
                 {...register("gotraOrNote")}
                 placeholder="Birthday, Anniversary, Family health..."
-                className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2 text-sm text-[#2C221E] focus:border-[#E06D1B] focus:outline-none"
+                className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2 text-sm text-[#2C221E] focus:border-primary focus:outline-none"
               />
               {errors.gotraOrNote && (
                 <p className="mt-1 text-xs text-destructive">
@@ -293,12 +293,12 @@ export function DonationForm({ selectedSeva }: DonationFormProps) {
                   className={cn(
                     "flex flex-col items-center justify-center gap-1.5 rounded-xl border p-3 text-xs font-semibold transition-all",
                     active
-                      ? "border-[#E06D1B] bg-[#F4EFE6] text-[#2C221E] ring-2 ring-[#E06D1B]/20"
-                      : "border-[#E2D6C3] bg-white text-muted-foreground hover:border-[#E06D1B]/50"
+                      ? "border-primary bg-[#F4EFE6] text-[#2C221E] ring-2 ring-[#E06D1B]/20"
+                      : "border-[#E2D6C3] bg-white text-muted-foreground hover:border-primary/50"
                   )}
                 >
                   <Icon
-                    className={cn("h-4 w-4", active ? "text-[#E06D1B]" : "")}
+                    className={cn("h-4 w-4", active ? "text-primary" : "")}
                   />
                   <span>{method.label}</span>
                 </button>
@@ -327,7 +327,7 @@ export function DonationForm({ selectedSeva }: DonationFormProps) {
           <Button
             type="submit"
             disabled={isSubmitting || isRedirecting}
-            className="h-11 w-full bg-[#E06D1B] text-sm font-semibold text-white hover:bg-[#c95e14]"
+            className="h-11 w-full bg-primary text-sm font-semibold text-white hover:bg-primary/90"
           >
             {isSubmitting || isRedirecting ? (
               <>
@@ -348,7 +348,7 @@ export function DonationForm({ selectedSeva }: DonationFormProps) {
           </Button>
 
           <p className="flex items-center justify-center gap-1.5 text-center text-[11px] text-muted-foreground">
-            <ShieldCheck className="h-3.5 w-3.5 text-[#E06D1B]" />
+            <ShieldCheck className="h-3.5 w-3.5 text-primary" />
             100% of your offering goes directly toward ISKCON Mahendranagar
             temple seva.
           </p>

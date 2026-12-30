@@ -49,10 +49,10 @@ export function QuickServicesGrid() {
         {quickServices.map((service) => (
           <div
             key={service.title}
-            className="flex flex-col justify-between rounded-xl border border-[#E2D6C3] bg-white p-5 transition-colors hover:border-[#E06D1B]/50"
+            className="flex flex-col justify-between rounded-xl border border-[#E2D6C3] bg-white p-5 transition-colors hover:border-primary/50"
           >
             <div className="space-y-3">
-              <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#F4EFE6] text-[#E06D1B]">
+              <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#F4EFE6] text-primary">
                 <service.icon className="h-5 w-5" />
               </div>
               <h3 className="font-serif text-base font-bold text-[#2C221E]">{service.title}</h3>
@@ -65,7 +65,7 @@ export function QuickServicesGrid() {
               <Button
                 render={<Link href={service.href} />}
                 variant="link"
-                className="h-auto p-0 text-xs font-semibold text-[#E06D1B]"
+                className="h-auto p-0 text-xs font-semibold text-primary"
               >
                 {service.cta}
                 <ArrowRight className="ml-1 h-3.5 w-3.5" />

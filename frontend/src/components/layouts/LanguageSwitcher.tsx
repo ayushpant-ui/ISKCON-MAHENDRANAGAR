@@ -12,8 +12,8 @@ export function LanguageSwitcher() {
         onClick={() => setLang("en")}
         className={`rounded-full px-2.5 py-1 transition ${
           lang === "en"
-            ? "bg-[#E06D1B] text-white"
-            : "text-[#2C221E] hover:text-[#E06D1B]"
+            ? "bg-primary text-white"
+            : "text-[#2C221E] hover:text-primary"
         }`}
       >
         EN
@@ -23,8 +23,8 @@ export function LanguageSwitcher() {
         onClick={() => setLang("np")}
         className={`rounded-full px-2.5 py-1 transition ${
           lang === "np"
-            ? "bg-[#E06D1B] text-white"
-            : "text-[#2C221E] hover:text-[#E06D1B]"
+            ? "bg-primary text-white"
+            : "text-[#2C221E] hover:text-primary"
         }`}
       >
         NP

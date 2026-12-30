@@ -72,14 +72,14 @@ export function DarshanGallery() {
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             placeholder="Search by festival, tithi, or shringar..."
-            className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] py-2 pl-9 pr-4 text-sm text-[#2C221E] focus:border-[#E06D1B] focus:outline-none"
+            className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] py-2 pl-9 pr-4 text-sm text-[#2C221E] focus:border-primary focus:outline-none"
           />
         </div>
 
         <button
           type="button"
           onClick={loadDarshanArchive}
-          className="inline-flex items-center justify-center gap-2 rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-4 py-2 text-xs font-semibold text-[#2C221E] transition hover:border-[#E06D1B]"
+          className="inline-flex items-center justify-center gap-2 rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-4 py-2 text-xs font-semibold text-[#2C221E] transition hover:border-primary"
         >
           <RefreshCw className={`h-3.5 w-3.5 ${isLoading ? "animate-spin" : ""}`} />
           Refresh Gallery
@@ -102,7 +102,7 @@ export function DarshanGallery() {
         </div>
       ) : filteredItems.length === 0 ? (
         <div className="flex flex-col items-center justify-center rounded-2xl border border-[#E2D6C3] bg-white p-12 text-center">
-          <Sparkles className="mb-2 h-8 w-8 text-[#E06D1B]" />
+          <Sparkles className="mb-2 h-8 w-8 text-primary" />
           <h3 className="font-serif text-lg font-bold text-[#2C221E]">
             No Darshan Photos Found
           </h3>
@@ -119,7 +119,7 @@ export function DarshanGallery() {
             <article
               key={item.id}
               onClick={() => setActivePhoto(item)}
-              className="group cursor-pointer overflow-hidden rounded-2xl border border-[#E2D6C3] bg-white shadow-xs transition hover:-translate-y-0.5 hover:border-[#E06D1B]/60 hover:shadow-md"
+              className="group cursor-pointer overflow-hidden rounded-2xl border border-[#E2D6C3] bg-white shadow-xs transition hover:-translate-y-0.5 hover:border-primary/60 hover:shadow-md"
             >
               <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#F4EFE6]">
                 <img
@@ -129,7 +129,7 @@ export function DarshanGallery() {
                 />
 
                 {idx === 0 && !searchQuery && (
-                  <span className="absolute left-3 top-3 rounded-full bg-[#E06D1B] px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-white shadow">
+                  <span className="absolute left-3 top-3 rounded-full bg-primary px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-white shadow">
                     Latest Darshan
                   </span>
                 )}
@@ -140,7 +140,7 @@ export function DarshanGallery() {
               </div>
 
               <div className="space-y-1.5 p-4">
-                <div className="flex items-center gap-1.5 text-[11px] font-medium text-[#E06D1B]">
+                <div className="flex items-center gap-1.5 text-[11px] font-medium text-primary">
                   <Calendar className="h-3.5 w-3.5" />
                   <span>{formatDate(item.darshanDate || item.createdAt)}</span>
                 </div>

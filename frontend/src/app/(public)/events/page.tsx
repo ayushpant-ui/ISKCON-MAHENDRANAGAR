@@ -76,11 +76,11 @@ export default function EventsPage() {
 
       {isLoading ? (
         <div className="flex items-center justify-center rounded-2xl border border-[#E2D6C3] bg-white p-14">
-          <Loader2 className="h-6 w-6 animate-spin text-[#E06D1B]" />
+          <Loader2 className="h-6 w-6 animate-spin text-primary" />
         </div>
       ) : filteredEvents.length === 0 ? (
         <div className="flex flex-col items-center justify-center rounded-2xl border border-[#E2D6C3] bg-white p-14 text-center">
-          <CalendarDays className="mb-2 h-8 w-8 text-[#E06D1B]" />
+          <CalendarDays className="mb-2 h-8 w-8 text-primary" />
           <p className="text-sm font-semibold text-[#2C221E]">
             {lang === "np" ? "कुनै कार्यक्रम भेटिएन" : "No upcoming events found"}
           </p>

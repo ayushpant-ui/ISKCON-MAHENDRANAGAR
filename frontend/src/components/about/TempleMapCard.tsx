@@ -16,7 +16,7 @@ export function TempleMapCard() {
         <div className="flex flex-col justify-between space-y-6 p-6 lg:col-span-5">
           <div className="space-y-4">
             <div>
-              <span className="text-xs font-semibold uppercase tracking-wider text-[#E06D1B]">
+              <span className="text-xs font-semibold uppercase tracking-wider text-primary">
                 Find Us
               </span>
               <h2 className="font-serif text-2xl font-bold text-[#2C221E]">
@@ -26,7 +26,7 @@ export function TempleMapCard() {
 
             <div className="space-y-4 text-sm">
               <div className="flex items-start gap-3">
-                <div className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#F4EFE6] text-[#E06D1B]">
+                <div className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#F4EFE6] text-primary">
                   <MapPin className="h-4 w-4" />
                 </div>
                 <div>
@@ -42,7 +42,7 @@ export function TempleMapCard() {
               </div>
 
               <div className="flex items-start gap-3">
-                <div className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#F4EFE6] text-[#E06D1B]">
+                <div className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#F4EFE6] text-primary">
                   <Clock className="h-4 w-4" />
                 </div>
                 <div>
@@ -56,7 +56,7 @@ export function TempleMapCard() {
               </div>
 
               <div className="flex items-start gap-3">
-                <div className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#F4EFE6] text-[#E06D1B]">
+                <div className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#F4EFE6] text-primary">
                   <Phone className="h-4 w-4" />
                 </div>
                 <div>
@@ -77,7 +77,7 @@ export function TempleMapCard() {
                 />
               }
               nativeButton={false}
-              className="w-full bg-[#E06D1B] text-white hover:bg-[#c95e14] sm:w-auto"
+              className="w-full bg-primary text-white hover:bg-primary/90 sm:w-auto"
             >
               <Navigation className="mr-2 h-4 w-4" />
               Get Directions on Google Maps

@@ -34,11 +34,11 @@ export function DonationsTable({
     <div className="overflow-hidden rounded-2xl border border-[#E2D6C3] bg-white shadow-xs">
       {isLoading ? (
         <div className="flex items-center justify-center p-12">
-          <Loader2 className="h-6 w-6 animate-spin text-[#E06D1B]" />
+          <Loader2 className="h-6 w-6 animate-spin text-primary" />
         </div>
       ) : items.length === 0 ? (
         <div className="flex flex-col items-center justify-center p-12 text-center">
-          <HeartHandshake className="mb-2 h-8 w-8 text-[#E06D1B]" />
+          <HeartHandshake className="mb-2 h-8 w-8 text-primary" />
           <p className="text-sm font-semibold text-[#2C221E]">
             No donation records found
           </p>

@@ -81,7 +81,7 @@ export function AdminLoginForm() {
             type="email"
             {...register("email")}
             placeholder="admin@iskconmahendranagar.org"
-            className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3.5 py-2.5 text-sm text-[#2C221E] focus:border-[#E06D1B] focus:outline-none"
+            className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3.5 py-2.5 text-sm text-[#2C221E] focus:border-primary focus:outline-none"
           />
           {errors.email && (
             <p className="mt-1 text-xs text-destructive">{errors.email.message}</p>
@@ -96,7 +96,7 @@ export function AdminLoginForm() {
             type="password"
             {...register("password")}
             placeholder="••••••••"
-            className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3.5 py-2.5 text-sm text-[#2C221E] focus:border-[#E06D1B] focus:outline-none"
+            className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3.5 py-2.5 text-sm text-[#2C221E] focus:border-primary focus:outline-none"
           />
           {errors.password && (
             <p className="mt-1 text-xs text-destructive">{errors.password.message}</p>
@@ -106,7 +106,7 @@ export function AdminLoginForm() {
         <Button
           type="submit"
           disabled={isSubmitting}
-          className="h-10 w-full bg-[#E06D1B] text-white hover:bg-[#c95e14]"
+          className="h-10 w-full bg-primary text-white hover:bg-primary/90"
         >
           {isSubmitting ? (
             <>

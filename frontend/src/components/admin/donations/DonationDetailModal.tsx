@@ -29,7 +29,7 @@ export function DonationDetailModal({
       >
         <div className="mb-4 flex items-start justify-between">
           <div>
-            <p className="text-[11px] font-semibold uppercase tracking-wide text-[#E06D1B]">
+            <p className="text-[11px] font-semibold uppercase tracking-wide text-primary">
               Seva Receipt Details
             </p>
             <h2 className="font-serif text-lg font-bold text-[#2C221E]">

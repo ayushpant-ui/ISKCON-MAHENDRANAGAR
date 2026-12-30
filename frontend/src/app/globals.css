@@ -2,8 +2,6 @@
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 
-@custom-variant dark (&:is(.dark *));
-
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -36,6 +34,9 @@
   --color-secondary: var(--secondary);
   --color-primary-foreground: var(--primary-foreground);
   --color-primary: var(--primary);
+  --color-primary-light: var(--primary-light);
+  --color-primary-dark: var(--primary-dark);
+  --color-primary-soft: var(--primary-soft);
   --color-popover-foreground: var(--popover-foreground);
   --color-popover: var(--popover);
   --color-card-foreground: var(--card-foreground);
@@ -62,9 +63,14 @@
   --popover: #FFFFFF;
   --popover-foreground: #2C221E;
 
-  /* Primary Saffron Accent */
-  --primary: #E06D1B;                  /* Sacred Saffron CTA */
+  /* Change ONLY this one hex to retheme the whole site */
+  --primary: #7A1F2B;                  /* Deep Peacock Teal */
   --primary-foreground: #FFFFFF;
+
+  /* Auto-generated shades derived from --primary */
+  --primary-light: color-mix(in srgb, var(--primary) 55%, white);
+  --primary-dark: color-mix(in srgb, var(--primary) 82%, black);
+  --primary-soft: color-mix(in srgb, var(--primary) 12%, white);
 
   /* Secondary Warm Sand & Temple Gold */
   --secondary: #F4EFE6;                /* Soft Sand surface */
@@ -78,58 +84,24 @@
   --destructive: #DC2626;
   --border: #E2D6C3;                   /* Warm parchment divider */
   --input: #E2D6C3;
-  --ring: #E06D1B;
+  --ring: var(--primary);
 
-  /* Charts (Saffron, Gold, Peacock, Terracotta, Sage) */
-  --chart-1: #E06D1B;
+  /* Charts (Primary, Gold, Saffron, Terracotta, Sage) */
+  --chart-1: var(--primary);
   --chart-2: #C59B27;
-  --chart-3: #1B3B48;
+  --chart-3: #E06D1B;
   --chart-4: #D97706;
   --chart-5: #4D7C0F;
 
   /* Sidebar Theme */
   --sidebar: #F4EFE6;                  /* Warm Sand background */
   --sidebar-foreground: #2C221E;       /* Charcoal Brown text */
-  --sidebar-primary: #E06D1B;          /* Deep Saffron active highlight */
+  --sidebar-primary: var(--primary);   /* Active highlight follows --primary */
   --sidebar-primary-foreground: #FFFFFF;
   --sidebar-accent: #EAE0D0;           /* Soft hover state */
   --sidebar-accent-foreground: #2C221E;
   --sidebar-border: #E2D6C3;           /* Subtle warm divider */
-  --sidebar-ring: #E06D1B;
-}
-
-.dark {
-  --background: #1A1412;               /* Deep temple dusk */
-  --foreground: #FAF7F2;
-  --card: #241C19;
-  --card-foreground: #FAF7F2;
-  --popover: #241C19;
-  --popover-foreground: #FAF7F2;
-  --primary: #F28500;                  /* Warm marigold glow */
-  --primary-foreground: #FFFFFF;
-  --secondary: #2E2420;
-  --secondary-foreground: #FAF7F2;
-  --muted: #2E2420;
-  --muted-foreground: #B8A99E;
-  --accent: #382C27;
-  --accent-foreground: #FAF7F2;
-  --destructive: #EF4444;
-  --border: #3D302A;
-  --input: #3D302A;
-  --ring: #F28500;
-  --chart-1: #F28500;
-  --chart-2: #D4AF37;
-  --chart-3: #38BDF8;
-  --chart-4: #FB923C;
-  --chart-5: #A3E635;
-  --sidebar: #211916;
-  --sidebar-foreground: #FAF7F2;
-  --sidebar-primary: #F28500;
-  --sidebar-primary-foreground: #FFFFFF;
-  --sidebar-accent: #2E2420;
-  --sidebar-accent-foreground: #FAF7F2;
-  --sidebar-border: #3D302A;
-  --sidebar-ring: #F28500;
+  --sidebar-ring: var(--primary);
 }
 
 @layer base {
@@ -143,7 +115,7 @@
     @apply font-sans;
   }
 
-   /* Automatic Nepali (Devanagari) font switching when NP is selected */
+  /* Automatic Nepali (Devanagari) font switching when NP is selected */
   html[lang="ne"] {
     font-family: var(--font-nepali), var(--font-sans), sans-serif;
   }

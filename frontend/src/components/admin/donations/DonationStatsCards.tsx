@@ -28,7 +28,7 @@ export function DonationStatsCards({
       <div className="rounded-2xl border border-[#E2D6C3] bg-white p-5">
         <div className="flex items-center justify-between">
           <p className="text-xs text-muted-foreground">Pending Verification</p>
-          <Clock className="h-4 w-4 text-[#E06D1B]" />
+          <Clock className="h-4 w-4 text-primary" />
         </div>
         <p className="mt-1 font-serif text-2xl font-bold text-[#2C221E]">
           {pendingCount}
@@ -38,7 +38,7 @@ export function DonationStatsCards({
       <div className="rounded-2xl border border-[#E2D6C3] bg-white p-5">
         <div className="flex items-center justify-between">
           <p className="text-xs text-muted-foreground">Total Seva Receipts</p>
-          <HeartHandshake className="h-4 w-4 text-[#E06D1B]" />
+          <HeartHandshake className="h-4 w-4 text-primary" />
         </div>
         <p className="mt-1 font-serif text-2xl font-bold text-[#2C221E]">
           {totalCount}

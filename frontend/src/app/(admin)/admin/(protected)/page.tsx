@@ -19,7 +19,7 @@ export default function AdminDashboardPage() {
           <p className="mt-1 font-serif text-2xl font-bold text-[#2C221E]">
             NPR 0
           </p>
-          <p className="mt-1 text-[11px] text-[#E06D1B]">Connect /donations/stats</p>
+          <p className="mt-1 text-[11px] text-primary">Connect /donations/stats</p>
         </div>
 
         <div className="rounded-2xl border border-[#E2D6C3] bg-white p-5">

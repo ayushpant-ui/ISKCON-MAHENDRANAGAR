@@ -98,7 +98,7 @@ export function DarshanUploadForm({ onUploaded }: DarshanUploadFormProps) {
 
       {/* Image Picker */}
       <div>
-        <label className="flex cursor-pointer flex-col items-center justify-center rounded-xl border-2 border-dashed border-[#E2D6C3] bg-[#FAF7F2] p-5 text-center transition hover:border-[#E06D1B]">
+        <label className="flex cursor-pointer flex-col items-center justify-center rounded-xl border-2 border-dashed border-[#E2D6C3] bg-[#FAF7F2] p-5 text-center transition hover:border-primary">
           {previewUrl ? (
             <img
               src={previewUrl}
@@ -107,7 +107,7 @@ export function DarshanUploadForm({ onUploaded }: DarshanUploadFormProps) {
             />
           ) : (
             <>
-              <UploadCloud className="mb-2 h-8 w-8 text-[#E06D1B]" />
+              <UploadCloud className="mb-2 h-8 w-8 text-primary" />
               <span className="text-xs font-semibold text-[#2C221E]">
                 Click to select deity darshan image
               </span>
@@ -134,7 +134,7 @@ export function DarshanUploadForm({ onUploaded }: DarshanUploadFormProps) {
         <input
           type="text"
           {...register("title")}
-          className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2 text-sm text-[#2C221E] focus:border-[#E06D1B] focus:outline-none"
+          className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2 text-sm text-[#2C221E] focus:border-primary focus:outline-none"
         />
         {errors.title && (
           <p className="mt-1 text-xs text-destructive">{errors.title.message}</p>
@@ -150,7 +150,7 @@ export function DarshanUploadForm({ onUploaded }: DarshanUploadFormProps) {
           rows={2}
           {...register("caption")}
           placeholder="e.g. Ekadashi special floral outfit..."
-          className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2 text-sm text-[#2C221E] focus:border-[#E06D1B] focus:outline-none"
+          className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] px-3 py-2 text-sm text-[#2C221E] focus:border-primary focus:outline-none"
         />
         {errors.caption && (
           <p className="mt-1 text-xs text-destructive">{errors.caption.message}</p>
@@ -174,7 +174,7 @@ export function DarshanUploadForm({ onUploaded }: DarshanUploadFormProps) {
       <Button
         type="submit"
         disabled={isSubmitting}
-        className="w-full bg-[#E06D1B] text-white hover:bg-[#c95e14]"
+        className="w-full bg-primary text-white hover:bg-primary/90"
       >
         {isSubmitting ? (
           <>

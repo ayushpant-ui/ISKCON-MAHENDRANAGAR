@@ -43,7 +43,7 @@ function SuccessContent() {
   if (isLoading) {
     return (
       <div className="mx-auto flex max-w-md flex-col items-center justify-center rounded-2xl border border-[#E2D6C3] bg-white p-10 text-center">
-        <Loader2 className="mb-3 h-8 w-8 animate-spin text-[#E06D1B]" />
+        <Loader2 className="mb-3 h-8 w-8 animate-spin text-primary" />
         <p className="text-sm font-semibold text-[#2C221E]">
           {lang === "np"
             ? "भुक्तानी प्रमाणित हुँदैछ..."
@@ -64,7 +64,7 @@ function SuccessContent() {
         <Button
           render={<Link href="/donate" />}
           nativeButton={false}
-          className="bg-[#E06D1B] text-white hover:bg-[#c95e14]"
+          className="bg-primary text-white hover:bg-primary/90"
         >
           {lang === "np" ? "फेरि प्रयास गर्नुहोस्" : "Return to Donate"}
         </Button>
@@ -129,7 +129,7 @@ function SuccessContent() {
         <Button
           render={<Link href="/" />}
           nativeButton={false}
-          className="flex-1 bg-[#E06D1B] text-xs text-white hover:bg-[#c95e14]"
+          className="flex-1 bg-primary text-xs text-white hover:bg-primary/90"
         >
           {lang === "np" ? "गृहपृष्ठ" : "Back Home"}
         </Button>
@@ -143,7 +143,7 @@ export default function DonateSuccessPage() {
     <Suspense
       fallback={
         <div className="flex justify-center p-12">
-          <Loader2 className="h-6 w-6 animate-spin text-[#E06D1B]" />
+          <Loader2 className="h-6 w-6 animate-spin text-primary" />
         </div>
       }
     >

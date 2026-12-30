@@ -40,7 +40,7 @@ export function EventsFilterBar({
               ? "कार्यक्रम वा पर्व खोज्नुहोस्..."
               : "Search festivals, kirtans, or venue..."
           }
-          className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] py-2 pl-9 pr-3 text-sm text-[#2C221E] focus:border-[#E06D1B] focus:outline-none"
+          className="w-full rounded-xl border border-[#E2D6C3] bg-[#FAF7F2] py-2 pl-9 pr-3 text-sm text-[#2C221E] focus:border-primary focus:outline-none"
         />
       </div>
 
@@ -52,8 +52,8 @@ export function EventsFilterBar({
             onClick={() => onCategoryChange(cat.value)}
             className={`rounded-lg px-3 py-1.5 text-xs font-medium transition ${
               selectedCategory === cat.value
-                ? "bg-[#E06D1B] text-white"
-                : "border border-[#E2D6C3] bg-[#FAF7F2] text-[#2C221E] hover:border-[#E06D1B]"
+                ? "bg-primary text-white"
+                : "border border-[#E2D6C3] bg-[#FAF7F2] text-[#2C221E] hover:border-primary"
             }`}
           >
             {cat[lang]}
