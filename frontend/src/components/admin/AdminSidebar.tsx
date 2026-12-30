@@ -10,6 +10,7 @@ import {
   HeartHandshake,
   LogOut,
   ExternalLink,
+  Users,
 } from "lucide-react";
 import {
   Sidebar,
@@ -32,6 +33,7 @@ const adminLinks = [
   { title: "Daily Darshan", href: "/admin/darshan", icon: Sparkles },
   { title: "Festivals & Events", href: "/admin/events", icon: Calendar },
   { title: "Seva & Donations", href: "/admin/donations", icon: HeartHandshake },
+  {title: "Volunteers",href: "/admin/volunteers",icon: Users,},
 ];
 
 export function AdminSidebar() {

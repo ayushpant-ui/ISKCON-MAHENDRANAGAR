@@ -7,6 +7,7 @@ import {
   HeartHandshake,
   MapPin,
   ShieldCheck,
+  Users,
 } from "lucide-react";
 
 export const sidebarNavGroups = [
@@ -24,6 +25,7 @@ export const sidebarNavGroups = [
       { title: "Festivals & Events", href: "/events", icon: Calendar },
       { title: "Youth & Gita Classes", href: "/programs", icon: BookOpen },
       { title: "Prasadam & Annadaan", href: "/seva", icon: Utensils },
+      {title: "Volunteer",href: "/volunteer",icon: Users,},
       { title: "Donate / Seva", href: "/donate", icon: HeartHandshake },
     ],
   },
