@@ -21,7 +21,7 @@ export interface HeroSlide {
 const HERO_SLIDES: HeroSlide[] = [
   {
     id: 1,
-    image: "/images/hero/slide-1.jpg",
+    image: "/images/HareKrishna1.jpeg",
     badge: "HOME OF LOVE AND DEVOTION",
     titlePrefix: "Welcome to",
     titleHighlight: "ISKCON Mahendranagar",
@@ -32,7 +32,7 @@ const HERO_SLIDES: HeroSlide[] = [
   },
   {
     id: 2,
-    image: "/images/hero/slide-2.jpg",
+    image: "/images/HareKrishna2.jpeg",
     badge: "DAILY DARSHAN & KIRTAN",
     titlePrefix: "Experience",
     titleHighlight: "Sri Sri Radha Krishna",
@@ -43,7 +43,7 @@ const HERO_SLIDES: HeroSlide[] = [
   },
   {
     id: 3,
-    image: "/images/hero/slide-3.jpg",
+    image: "/images/HareKrishna3.jpeg",
     badge: "SUNDAY LOVE FEAST & YOUTH",
     titlePrefix: "Chant, Dance &",
     titleHighlight: "Honor Prasadam",
